@@ -20,6 +20,30 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "cravd",
+    title: "Cravd",
+    summary: 
+    "A social app for UCSD students to review dining hall food and plan meals with friends. I led a team of four, designed it in Figma, and built it with React, Vite, and Firebase, deployed on Vercel.",
+   description: [
+      "At UCSD, getting lunch with someone usually starts with “anyone free?” in a group chat. It's easy to miss, and even when someone answers, you still have to agree on a time, a dining hall, and something everyone can eat. Often it's simpler to just eat alone. Cravd turns that question into a plan.",
+      "Our team surveyed 18 UCSD students about how they choose dining hall food. 15 of them had tried or avoided a dish because of someone else's experience. Food decisions turned out to be social, so we shifted Cravd from a food review app to one that helps friends plan meals together.",
+      "On Cravd, students mark themselves free, and their status switches off on its own. They send lunch invites that disappear if nobody answers, see who's down in real time, and use Blend, a feature that ranks dishes by how well they suit the less-matched person, so the pick works for both. It never suggests either person's allergens. Explore lists 31 real dishes from nine UCSD dining halls, and friends can post their meal together afterward.",
+      "I organized the project and built both the app and its case study site, front end and back end. That included the Firebase setup and hosting, the app's foundation and demo flow, and integrating each teammate's features. I also led the Week 10 redesign in UC San Diego colors and reworked Blend's scoring to be fairer.",
+      "We tested Cravd with classmates on their own phones over two rounds. After Round 1, we added invite alerts, party size, and separate plates so friends could eat together without ordering the same dish. In Round 2, 18 people sent 20 invites: 15 got a yes and 14 ended with a dish picked, with a median of 18 seconds to answer an invite.",
+      "Built for COGS 123 (Social Computing) with Sneha Kuppili, Anushka Joshi, and Juan Vasquez.",
+    ],
+    role: "Team Lead, Design + Development",
+    year: "2026",
+    image: "/projects/cravd-cover.png",
+    link :"https://h7torres.github.io/cravd-portfolio/",
+    gallery: [
+      { src: "/projects/cravd-screens.png", caption: "Home, invites, Blend, and Explore in the working prototype" }
+      // { src: "/projects/cravd-testing.jpg", caption: "Testing Cravd with classmates" },
+    ],
+    featured: true,
+  },
+
+  {
   slug: "san-ysidro-archive",
   title: "San Ysidro Archive",
   summary:
@@ -46,6 +70,8 @@ export const projects: Project[] = [
     title: "KSDT Radio",
     summary:
       "The new website for KSDT, UCSD’s student radio station, built with a student dev team using Next.js and TypeScript. I worked closely with designers to translate their Figma designs into responsive pages for mobile and desktop. From there, we integrated Sanity CMS for content and embedded the Radio.co live stream, creating a fully functional radio site for the UCSD community to tune in.",
+    role: "Development",
+    year: "2026",
     image: "/projects/ksdt-page.png",
     link: "https://ksdtradio.org/",
     gallery: [{ src: "/projects/ksdt-page1.png" }],
@@ -63,7 +89,8 @@ export const projects: Project[] = [
     image: "/projects/home1.png",
     gallery: [{ src: "/projects/home1.png" },{ src: "/projects/home2.png" }, { src: "/projects/home3.png" }],
     featured: true,
-  },
+  }
+  
   
 ];
 

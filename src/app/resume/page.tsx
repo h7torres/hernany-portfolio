@@ -12,101 +12,6 @@ type Entry = {
   points?: string[];
 };
 
-const experience: Entry[] = [
-  {
-    title: "Computer Engineer / Web Developer",
-    org: "KSDT Radio",
-    place: "UCSD",
-    dates: "Apr 2026 – Present",
-    points: [
-      "- develop the station’s website with a student dev team using Next.js and TypeScript, collaborating through GitHub",
-      "- build pages from shared Figma designs, translating UI mockups into responsive components",
-    ],
-  },
-  {
-    title: "Web Developer / Publicity",
-    org: "Flying Samaritans at UC San Diego",
-    place: "UCSD",
-    dates: "Sep 2026 – Present",
-    points: [
-      "- design graphics and social media content to promote club events, recruitment, and announcements",
-      "- develop, design, and maintain the club’s website using React, keeping info up to date",
-      "- work with the publicity committee to keep visual branding consistent across social media and the web",
-    ],
-  },
-  {
-    title: "Owner",
-    org: "Vintage Clothing Seller",
-    dates: "Aug 2020 – Present",
-    points: [
-      "- grew a vintage resale business to 2,000+ items sold, both in person and online",
-      "- source and price inventory based on resale and seasonal trend research",
-      "- run pop-ups and vendor collaborations; shoot and edit product photos for a consistent visual brand",
-    ],
-  },
-  {
-    title: "Apprentice, Project Manager",
-    org: "Design for America IDEA Program",
-    place: "UCSD",
-    dates: "Sep 2025 – Jan 2026",
-    points: [
-      "- served as project manager within a design team focused on UI/UX innovation for The Nature Conservancy",
-      "- developed and guided project goals, aligning design and research efforts",
-      "- led team meetings, set deadlines, and coordinated communication among designers",
-    ],
-  },
-  {
-    title: "Research Assistant",
-    org: "Bilingualism in Context",
-    place: "UCSD",
-    dates: "Sep 2025 – Dec 2025",
-    points: [
-      "- listened to and analyzed audio stimuli in English and Spanish to collect and code linguistic data",
-      "- contributed to data quality control and organization in Excel",
-    ],
-  },
-  {
-    title: "App Developer",
-    org: "GATE Center for Electric Drive Transportation",
-    place: "SDSU",
-    dates: "Jun 2024 – Oct 2024",
-    points: [
-      "- collaborated with postdoctoral electrical engineering researchers to design and develop an Android app that tracks and visualizes research data",
-      "- built features in Kotlin and ran design iterations and usability testing for engineering researchers",
-    ],
-  },
-];
-
-const projects: Entry[] = [
-  {
-    title: "Team Lead, Product Designer & Full-Stack Developer",
-    org: "Cravd",
-    dates: "Sep 2026 – Dec 2026",
-    points: [
-      "- led a 4-person team building a social dining hall app in Figma, React, and Firebase, deployed on Vercel",
-      "- surveyed students and used findings plus instructor feedback to pivot from an informational app to a social app",
-      "- tested the prototype live with classmates over two demo rounds, redesigning key features between rounds",
-    ],
-  },
-  {
-    title: "Designer & Developer",
-    org: "San Ysidro Archive",
-    dates: "Jun 2026 – Present",
-    points: [
-      "- designed the UX in Figma and built a San Ysidro community history site in React, Vite, and Tailwind",
-      "- built a photo library, collections system, and resident video profiles from curated archival materials",
-      "- wrote an image compression pipeline and fixed SPA routing, improving page load speed",
-      "- helped host an in-person community event that brought the archive offline for 100 attendees",
-    ],
-  },
-];
-
-const work: Entry[] = [
-  { title: "Barista", org: "Starbucks", dates: "Jan 2026 – Present" },
-  //{ title: "Retail Sales Associate", org: "PacSun", dates: "Nov 2025 – May 2026" },
-  //{ title: "Associate", org: "In-N-Out", dates: "Sep 2022 – Apr 2024" },
-];
-
 const education: Entry[] = [
   {
     title: "B.S. Cognitive Science, Design and Interaction",
@@ -117,6 +22,157 @@ const education: Entry[] = [
     title: "A.S. Liberal Arts and Sciences: Mathematics and Pre-Engineering",
     org: "San Diego City College",
     dates: "Sep 2022 – Jun 2025",
+  },
+];
+
+
+
+const projects: Entry[] = [
+  {
+    title: "Project Lead, Product Designer & Full-Stack Developer",
+    org: "Cravd",
+    dates: "Sep 2026 – Dec 2026",
+    points: [
+      "- led a 4-person team in COGS 123 (Social Computing) from concept to a working lunch-planning app for UCSD students, built with React, Firebase, and Vercel",
+      "- surveyed 18 students on how they choose dining hall food, then used the findings and instructor feedback to pivot from food reviews to helping friends plan meals together",
+      "- built the app's foundation, including onboarding, live “Active now” availability, shared meal posts, and real menus for 31 dishes across nine dining halls",
+      "- rewrote Blend, the app's dish-matching feature, to rank dishes by the less-matched friend's fit so a shared pick works for both people",
+      "- integrated each teammate's features into the app and led the week 10 redesign in UC San Diego colors",
+      "- ran two rounds of in-class user testing; in round 2, 18 people sent 20 invites, 15 were accepted, and the median reply time was 18 seconds",
+      "- built the project's case study site presenting our research, testing results, and reflections",
+    ],
+  },
+  {
+    title: "Designer & Developer",
+    org: "San Ysidro Archive",
+    dates: "Jun 2026 – Present",
+    points: [
+      "- designed the visual identity and UX in Figma and built a community history site for San Ysidro (92173) in React, Vite, and Tailwind, deployed on GitHub Pages",
+      "- built a masonry photo library holding around 200 archival photos, a collections system, and neighbor profiles with embedded video interviews",
+      "- curated and organized archival photos, artifacts, and documents into themed collections",
+      "- wrote an image compression pipeline, fixed SPA routing on static hosting, and added Open Graph tags for faster loads and clean link previews",
+      "- helped host an in-person community event that brought the archive offline for 100 attendees",
+    ],
+  },
+  {
+    title: "Co-Founder, Brand Director & Web Developer",
+    org: "Galeria De HOMÈ",
+    dates: "Jan 2025 – Present",
+    points: [
+      "- co-founded a San Diego art, clothing, and media brand and lead its brand direction, keeping the look and voice consistent across the website, social media, and products",
+      "- designed and built galeriadehome.com in React, Vite, and Tailwind, with pages for videos, the GDH Arts Magazine, a photo gallery, and About",
+      "- continuously ship new features and content to the site, which pairs with the brand's Shopify store for products and checkout",
+      "- run the brand's Instagram and help take pieces like screen-printed trucker hats from design to production",
+    ],
+  },
+  {
+    title: "Business & Market Strategy (Team Project)",
+    org: "Miro",
+    dates: "Sep 2026 – Dec 2026",
+    points: [
+      "- worked on a team developing Miro, an AI-based B2B software concept that helps grocery stores track expiration dates, automate markdowns, and alert shoppers to discounts",
+      "- contributed to market sizing and the business plan",
+      "- presented the Porter's Five Forces competitive analysis in the team's pitch",
+    ],
+  },
+];
+
+const experience: Entry[] = [
+  {
+    title: "Computer Engineer / Web Developer",
+    org: "KSDT Radio",
+    place: "UCSD",
+    dates: "Apr 2026 – Present",
+    points: [
+      "- helped launch ksdtradio.org, UCSD's student radio site, with a student dev team using Next.js and TypeScript, collaborating through GitHub",
+      "- built responsive News, Get Involved, and About pages from designers' Figma mockups for mobile and desktop",
+      "- worked on a site that uses Sanity CMS for content and an embedded live stream so the UCSD community can tune in",
+    ],
+  },
+  {
+    title: "Web Developer / Publicity",
+    org: "Flying Samaritans at UC San Diego",
+    place: "UCSD",
+    dates: "Sep 2026 – Present",
+    points: [
+      "- rebuilt the club's Squarespace site as a custom React, Vite, and Tailwind site, giving the club full control of its design and updates",
+      "- maintain the site so event, recruitment, and club info stays up to date",
+      "- design graphics and social media content to promote club events, recruitment, and announcements",
+      "- work with the publicity committee to keep visual branding consistent across social media and the web",
+    ],
+  },
+  {
+    title: "Founder & Owner",
+    org: "Vintage Resale Business",
+    dates: "Aug 2020 – Present",
+    points: [
+      "- founded and have run a vintage resale business for 6+ years, selling 2,000+ items across Depop, Instagram, and in-person pop-ups",
+      "- source, price, and curate inventory using resale market research and seasonal trends",
+      "- plan and run pop-up events and vendor collaborations, including logistics",
+      "- shoot styled flatlays and edit product photos to keep a consistent visual brand",
+    ],
+  },
+  {
+    title: "Apprentice, Project Manager",
+    org: "Design for America IDEA Program",
+    place: "UCSD",
+    dates: "Sep 2025 – Jan 2026",
+    points: [
+      "- served as project manager for a design team focused on UI/UX innovation for The Nature Conservancy",
+      "- defined and guided project goals, keeping design and research work aligned",
+      "- led team meetings, set deadlines, and coordinated communication among designers",
+    ],
+  },
+  {
+    title: "Research Assistant",
+    org: "Bilingualism in Context",
+    place: "UCSD",
+    dates: "Sep 2025 – Dec 2025",
+    points: [
+      "- listened to and analyzed English and Spanish audio stimuli to collect and code linguistic data",
+      "- contributed to data quality control and organization in Excel",
+    ],
+  },
+  {
+    title: "App Developer",
+    org: "GATE Center for Electric Drive Transportation",
+    place: "SDSU",
+    dates: "Jun 2024 – Oct 2024",
+    points: [
+      "- collaborated with postdoctoral electrical engineering researchers to design and develop an Android app that tracks and visualizes research data",
+      "- built features in Kotlin and ran design iterations and usability testing with the engineering researchers",
+    ],
+  },
+];
+
+const work: Entry[] = [
+  {
+    title: "Barista",
+    org: "Starbucks",
+    dates: "Jan 2026 – Present",
+    points: [
+      "- deliver quality barista service in a high-volume environment",
+      "- collaborate with associates during peak rushes to maintain speed of service and store cleanliness",
+    ],
+  },
+  {
+    title: "Retail Sales Associate",
+    org: "PacSun",
+    dates: "Nov 2025 – May 2026",
+  },
+  {
+    title: "Associate / Clean Up Crew",
+    org: "In-N-Out",
+    dates: "Sep 2022 – Apr 2024",
+    points: [
+      "- delivered excellent customer service by assisting and addressing needs promptly",
+      "- collaborated in a fast-paced, team-oriented environment to ensure smooth operations and high efficiency",
+    ],
+  },
+  {
+    title: "Barista",
+    org: "Tapioca Express",
+    dates: "2021 – 2022",
   },
 ];
 
@@ -201,28 +257,24 @@ export default function ResumePage() {
           ))}
         </dl>
       </Section>
-      
+
+         <Section label="projects">
+        {projects.map((e) => (
+          <Item key={e.org} entry={e} />
+        ))}
+      </Section>
+
       <Section label="experience">
         {experience.map((e) => (
           <Item key={e.org} entry={e} />
         ))}
       </Section>
 
-      <Section label="projects">
-        {projects.map((e) => (
-          <Item key={e.org} entry={e} />
-        ))}
-      </Section>
-
-
-
       <Section label="work">
         {work.map((e) => (
           <Item key={e.org} entry={e} />
         ))}
       </Section>
-
-      
     </section>
   );
 }

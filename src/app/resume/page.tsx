@@ -17,10 +17,31 @@ const experience: Entry[] = [
     title: "Computer Engineer / Web Developer",
     org: "KSDT Radio",
     place: "UCSD",
-    dates: "May 2026 – Present",
+    dates: "Apr 2026 – Present",
     points: [
       "- develop the station’s website with a student dev team using Next.js and TypeScript, collaborating through GitHub",
-      "- build pages from shared figma designs, translating UI mockups into responsive components",
+      "- build pages from shared Figma designs, translating UI mockups into responsive components",
+    ],
+  },
+  {
+    title: "Web Developer / Publicity",
+    org: "Flying Samaritans at UC San Diego",
+    place: "UCSD",
+    dates: "Sep 2026 – Present",
+    points: [
+      "- design graphics and social media content to promote club events, recruitment, and announcements",
+      "- develop, design, and maintain the club’s website using React, keeping info up to date",
+      "- work with the publicity committee to keep visual branding consistent across social media and the web",
+    ],
+  },
+  {
+    title: "Owner",
+    org: "Vintage Clothing Seller",
+    dates: "Aug 2020 – Present",
+    points: [
+      "- grew a vintage resale business to 2,000+ items sold, both in person and online",
+      "- source and price inventory based on resale and seasonal trend research",
+      "- run pop-ups and vendor collaborations; shoot and edit product photos for a consistent visual brand",
     ],
   },
   {
@@ -29,8 +50,8 @@ const experience: Entry[] = [
     place: "UCSD",
     dates: "Sep 2025 – Jan 2026",
     points: [
-      "- managed a design team focused on UI/UX innovation for The Nature Conservancy",
-      "- set project goals, aligning design and research efforts toward measurable impact",
+      "- served as project manager within a design team focused on UI/UX innovation for The Nature Conservancy",
+      "- developed and guided project goals, aligning design and research efforts",
       "- led team meetings, set deadlines, and coordinated communication among designers",
     ],
   },
@@ -40,7 +61,7 @@ const experience: Entry[] = [
     place: "UCSD",
     dates: "Sep 2025 – Dec 2025",
     points: [
-      "- analyzed English and Spanish audio stimuli to collect and code linguistic data",
+      "- listened to and analyzed audio stimuli in English and Spanish to collect and code linguistic data",
       "- contributed to data quality control and organization in Excel",
     ],
   },
@@ -50,39 +71,40 @@ const experience: Entry[] = [
     place: "SDSU",
     dates: "Jun 2024 – Oct 2024",
     points: [
-      "- designed and developed an Android app with post-doctoral EEs to track and visualize research data",
-      "- built features in Kotlin and ran design iterations and usability testing with engineering researchers",
-    ],
-  },
-  {
-    title: "Owner",
-    org: "Vintage Clothing Seller",
-    dates: "Aug 2020 – Present",
-    points: [
-      "- source, price, and curate vintage inventory based on resale and seasonal market research",
-      "- plan and manage pop-up events, vendor collaborations, and logistics",
-      "- photograph products and edit images to maintain a consistent visual brand",
+      "- collaborated with postdoctoral electrical engineering researchers to design and develop an Android app that tracks and visualizes research data",
+      "- built features in Kotlin and ran design iterations and usability testing for engineering researchers",
     ],
   },
 ];
 
 const projects: Entry[] = [
   {
-    title: "Web Developer",
+    title: "Team Lead, Product Designer & Full-Stack Developer",
+    org: "Cravd",
+    dates: "Sep 2026 – Dec 2026",
+    points: [
+      "- led a 4-person team building a social dining hall app in Figma, React, and Firebase, deployed on Vercel",
+      "- surveyed students and used findings plus instructor feedback to pivot from an informational app to a social app",
+      "- tested the prototype live with classmates over two demo rounds, redesigning key features between rounds",
+    ],
+  },
+  {
+    title: "Designer & Developer",
     org: "San Ysidro Archive",
     dates: "Jun 2026 – Present",
     points: [
-      "- designed and built a community history site with a photo library, collections, and video profiles",
-      "- curated and organized archival data, artifacts, and documents",
-      "- built an image compression pipeline and fixed SPA routing issues to improve load performance",
+      "- designed the UX in Figma and built a San Ysidro community history site in React, Vite, and Tailwind",
+      "- built a photo library, collections system, and resident video profiles from curated archival materials",
+      "- wrote an image compression pipeline and fixed SPA routing, improving page load speed",
+      "- helped host an in-person community event that brought the archive offline for 100 attendees",
     ],
   },
 ];
 
 const work: Entry[] = [
-  { title: "Barista", org: "Starbucks", dates: "Apr 2026 – Present" },
+  { title: "Barista", org: "Starbucks", dates: "Jan 2026 – Present" },
   //{ title: "Retail Sales Associate", org: "PacSun", dates: "Nov 2025 – May 2026" },
-  { title: "Associate", org: "In-N-Out", dates: "Sep 2022 – Apr 2024" },
+  //{ title: "Associate", org: "In-N-Out", dates: "Sep 2022 – Apr 2024" },
 ];
 
 const education: Entry[] = [
@@ -113,7 +135,7 @@ const skills = [
   },
   {
     label: "development",
-    items: "react, next.js, typescript, javascript, tailwind css, html, git/github, kotlin, mongodb",
+    items: "react, next.js, typescript, javascript, tailwind css, html, vite, firebase, vercel, git/github, kotlin, mongodb",
   },
   { label: "languages", items: "English and Spanish (bilingual)" },
 ];
